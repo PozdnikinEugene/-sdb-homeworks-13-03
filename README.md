@@ -72,7 +72,7 @@ root@tareget:/home/eugene# tail -n 100 -f /var/log/suricata/fast.log
 07/13/2026-12:13:33.239930  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.122.221:45994 -> 192.168.122.188:22
 ```
 В логх fail2ban:
-События от sshd от том что найден адрес который ведет полую активность, а в конце и вовсе попадает в бан.
+События от sshd от том что найден адрес который ведет негативную активность, а в конце и вовсе попадает в бан.
 ```
 2026-07-13 12:13:42,791 fail2ban.filter         [2800]: INFO    [sshd] Found 192.168.122.221 - 2026-07-13 12:13:32
 2026-07-13 12:13:42,793 fail2ban.filter         [2800]: INFO    [sshd] Found 192.168.122.221 - 2026-07-13 12:13:33
